@@ -1,8 +1,8 @@
 from sqlalchemy import create_engine
 from sqlalchemy.orm import declarative_base,sessionmaker
-from config import setting
+from app.core.config import setting
 
-engine = create_engine(setting.DATABASE_URL,connect_args={"check_same_thread":False})
+engine = create_engine(setting.DATABASE_URL)
 
 session = sessionmaker(autocommit=False,autoflush=False,bind=engine)
 
@@ -14,3 +14,5 @@ def get_db():
         yield db
     finally:
         db.close()    
+
+

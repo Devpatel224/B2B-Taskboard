@@ -2,7 +2,7 @@ import uuid
 from datetime import datetime
 from sqlalchemy import Column,String,DateTime,Enum,Text
 import enum
-from core.database import Base
+from app.core.database import Base
 
 class TaskStatus(str,enum.Enum):
     PENDING = 'pending'

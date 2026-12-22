@@ -1,8 +1,8 @@
 import httpx
 from fastapi import Depends,HTTPException,Request,status
 from clerk_backend_api.security import AuthenticateRequestOptions
-from config import setting
-from clerk import clerk
+from app.core.config import setting
+from app.core.clerk import clerk
 
 
 class AuthUser:

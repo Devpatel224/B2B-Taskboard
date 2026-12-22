@@ -1,6 +1,6 @@
 from pydantic import BaseModel
 from typing import Optional
-from models.task import TaskStatus
+from app.models.task import TaskStatus
 from datetime import datetime
 
 
@@ -27,7 +27,7 @@ class TaskResponse(BaseModel):
       created_by : str
       created_at : datetime
       updated_at : datetime
-        # Allow Pydantic to read data from object attributes,
+        # Allow Pydantic to read data from object attributes from sqlalchemy,
       class Config:
             from_attributes = True
 
